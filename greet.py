@@ -1,6 +1,5 @@
 def greet(name):
-    return f"Namaste, {name}"
+    return f"Hello, {name}"
 
-print(greet("CCE 5001"))# test
-# x
-# y
+for person in ["Asha", "Ravi", "Meera"]:
+    print(greet(person))
