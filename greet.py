@@ -14,3 +14,12 @@ def farewell(name):
 
 
 print(farewell("Asha"))
+
+SHOW_BANNER = False   # feature flag: turn on when the banner is finished
+
+def banner():
+    return "=== CCE 5001 ==="
+
+
+if SHOW_BANNER:
+    print(banner())
