@@ -8,3 +8,9 @@ def shout(name):
     return greet(name).upper()
 
 print(shout("team"))
+
+def farewell(name):
+    return f"Goodbye, {name}"
+
+
+print(farewell("Asha"))
